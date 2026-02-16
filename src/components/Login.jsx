@@ -1,5 +1,5 @@
 import React from 'react'
-import NavBar from './NavBar'
+
 import { useNavigate } from "react-router-dom";
 
 const Login = ({user, setUser, setInput, input}) => {
@@ -29,7 +29,7 @@ const Login = ({user, setUser, setInput, input}) => {
 
   return (
     <div>
-    <NavBar/>
+ 
     <form className="row g-3 needs-validation" novalidate onSubmit={onNameSubmit}>
   <div className="col-md-4">
     <label htmlFor="validationCustom01" className="form-label">First name</label>

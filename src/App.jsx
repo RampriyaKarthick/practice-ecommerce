@@ -7,6 +7,7 @@ import{BrowserRouter as Router,Routes,Route} from  'react-router-dom'
 import ProductDetails from './components/ProductDetails'
 import { useState } from 'react'
 import ProductList from './components/ProductList'
+import NavBar from './components/NavBar'
 
 function App() { 
   const [user, setUser] = useState({});
@@ -19,9 +20,10 @@ const [input, setInput] = useState({
 
   return (
  <div>
- 
+
   
    <Router>
+    <NavBar/>
    
    <Routes>
       <Route path="/" element={<Home/>} />
